@@ -28,6 +28,21 @@
 
 ## 🖼️ Портфолио
 
+### ⚙️ [GUI/Клиент] LegacyLevels 2.0 (1.7.10)
+Эта модификация на поэтапное усиление оружия и комплектов брони с системой риска, кастомизацией бонусов, переносом уровней и встроенным современным интерфейсом. 
+Модификация так же связана с модификацией CustomTooltips 2.0.
+
+**Скриншоты:**  
+<img src="screenshots/Levels.png" width="800"/>  
+<img src="screenshots/Levels2.png" width="800"/>  
+<img src="screenshots/Levels3.png" width="800"/>  
+<img src="screenshots/Levels4.png" width="800"/>  
+<img src="screenshots/Levels5.png" width="800"/>  
+<img src="screenshots/Levels6.png" width="800"/>  
+<img src="screenshots/Levels7.png" width="800"/>  
+
+---
+
 ### ⚙️ [GUI/Клиент] CustomTooltips 2.0 (1.7.10)  
 Измененное отображение информации об предмете.
 
