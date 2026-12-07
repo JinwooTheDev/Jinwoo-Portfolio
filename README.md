@@ -34,6 +34,8 @@
 **Скриншоты:**  
 <img src="screenshots/tooltipsNEW.png" width="800"/>  
 <img src="screenshots/tooltipsNEW1.png" width="800"/>
+<img src="screenshots/tooltipsNEW2.png" width="800"/>  
+<img src="screenshots/tooltipsNEW3.png" width="800"/>
 
 ---
 
